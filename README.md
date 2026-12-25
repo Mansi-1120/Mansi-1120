@@ -1,26 +1,50 @@
-# Mansi Singh
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" alt="Mansi Singh. I don't manipulate people. Just robots. MS Robotics, Boston University." width="100%">
+</picture>
 
-MS student in Robotics and Autonomous Systems at Boston University, graduating January 2027. I work on perception for robotic manipulation, and I came to it from the hardware side: about 2.5 years as an R&D design engineer putting FANUC and Yaskawa robots on glass production lines.
+<p align="center">
+  <a href="https://singhmansi.me"><b>Portfolio</b></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/mansi-singh-924b05240/"><b>LinkedIn</b></a> &nbsp;·&nbsp;
+  <a href="mailto:mansisg@bu.edu"><b>mansisg@bu.edu</b></a>
+</p>
 
-[Portfolio](https://singhmansi.me) · [LinkedIn](https://www.linkedin.com/in/mansi-singh-924b05240/) · [Email](mailto:mansisg@bu.edu)
+I spent about 2.5 years putting FANUC and Yaskawa robots on glass production lines. Then I wanted to know how a robot decides what to do, so I came to Boston University for an MS in robotics. I graduate in January 2027 and I'm looking for full-time work in robot perception and manipulation.
 
-## Projects
+## How robots think, and where I've worked
 
-**[Ghost-Free SLAM](https://github.com/Mansi-1120/Ghost-free-slam)**: visual SLAM in scenes full of moving people. Masking them out with YOLO26 before ORB-SLAM3 sees the frame cuts trajectory error by 92.2% on TUM `walking_xyz` (0.341 m to 0.027 m). Team project, now being extended with Prof. Andrew Wood.
+| Stage | What I built |
+|:--|:--|
+| **1. Sense** | Meter-reading model on an ESP32-CAM, IIT BHU<br>**98.68% accuracy**, with an [open dataset](https://dx.doi.org/10.21227/zhbq-8c19) |
+| **2. Understand** | [Ghost-Free SLAM](https://github.com/Mansi-1120/Ghost-free-slam), localization around moving people<br>**92.2% lower trajectory error** |
+| **3. Decide** | [SortiBot](https://github.com/Mansi-1120/sortibot-simulation), from camera image to pick command in ROS 2<br>**Metal, plastic and paper or wood**, simulated in Gazebo |
+| **4. Act** | Robot grippers and furnace automation, Asahi India Glass<br>**600 to 900 units per shift** |
 
-[![Original frame next to the masked frame](https://raw.githubusercontent.com/Mansi-1120/Ghost-free-slam/main/masking/masked_frames/examples/walking_xyz_example_02.png)](https://github.com/Mansi-1120/Ghost-free-slam)
+## Featured: Ghost-Free SLAM
 
-**[SortiBot](https://github.com/Mansi-1120/sortibot-simulation)**: a ROS 2 and Gazebo waste sorting cell with a 4-DOF arm, a wrist camera and a TensorFlow Lite detector.
+<p>
+  <img src="assets/slam-original.jpg" width="49%" alt="Camera frame with a person walking past a desk">
+  <img src="assets/slam-masked.jpg" width="49%" alt="The same frame with the person masked out">
+</p>
+
+People walking through a scene make ORB-SLAM3 drift away from the camera's real path. We mask them out with YOLO26 before it sees the frame.
+
+| TUM `walking_xyz` | Trajectory error |
+|:--|--:|
+| ORB-SLAM3 alone | 0.341 m |
+| With masking | **0.027 m** |
+
+I led the team of five and worked on reprojection, ORB-SLAM3 integration and error analysis. We're now extending it with Prof. Andrew Wood. **[See the code and all results](https://github.com/Mansi-1120/Ghost-free-slam)**
 
 ## Research
 
-My MS thesis, in the Morphable Biorobotics Lab with Prof. Tommaso Ranzani, is on a soft bio-inspired manipulator for underwater manipulation. I defended it in December 2026.
+**MS thesis, Morphable Biorobotics Lab, with Prof. Tommaso Ranzani.** A soft, octopus-inspired manipulator for underwater manipulation. I designed and fabricated the tapered arm and the pincer. Defended in December 2026.
 
-## Tools I use
+## Toolkit
 
-| | |
-|---|---|
-| Languages | Python, C++, MATLAB |
-| Robotics | ROS 2, Gazebo, MoveIt, ORB-SLAM3 |
-| Vision and ML | PyTorch, TensorFlow, OpenCV, YOLO26 |
-| Hardware | Arduino, ESP32, SolidWorks, Ansys, pneumatics |
+| Stage | Tools |
+|:--|:--|
+| **Sense** | OpenCV, RGB-D cameras, ESP32, Arduino, force and pressure sensors |
+| **Understand** | PyTorch, TensorFlow, YOLO26, ORB-SLAM3 |
+| **Decide** | Python, C++, ROS 2, MoveIt, Gazebo, MATLAB |
+| **Act** | FANUC, Yaskawa, pneumatics, SolidWorks, Ansys |
