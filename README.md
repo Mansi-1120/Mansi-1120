@@ -52,6 +52,6 @@ I started in mechanical design. For about 2.5 years I put FANUC and Yaskawa robo
 
 # 📊 GitHub Stats:
 
-![Mansi's GitHub stats](https://github-readme-stats.vercel.app/api?username=Mansi-1120&theme=transparent&hide_border=true&hide_rank=true&show_icons=true) ![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Mansi-1120&theme=transparent&hide_border=true&layout=compact)
+![Mansi's GitHub stats](https://github-readme-stats.vercel.app/api?username=Mansi-1120&theme=transparent&hide_border=true&disable_animations=true&hide_rank=true&show_icons=true) ![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Mansi-1120&theme=transparent&hide_border=true&disable_animations=true&layout=compact)
 
 <!-- Made with GPRM ( https://gprm.itsvg.in ) -->
